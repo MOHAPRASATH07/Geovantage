@@ -3,3 +3,13 @@ venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.pytest_cache/
+*.db
+.DS_Store
+data/raw/
+data/processed/
+.claude/
+cache/
+uvicorn.log
+training_data.csv
+walksheds.geojson
